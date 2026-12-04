@@ -18,13 +18,13 @@ while s <= 0 or x < 0 or y <= 0:
 
     s = Decimal(input('Размер кредита:'))
     x = Decimal(input('Процентная ставка годовых:'))
-    y = Decimal(input('Количество лет:'))
+    y, y1 = [Decimal(x) for x in  input('Количество лет и месяцев(через пробел):').split()]
 
 print(f'\nВаша запрос принят\n')
 
 s = money(s)
 r = x / Decimal(100) / Decimal(12)
-m = y * 12
+m = y * 12 + y1
 
 if r == 0:
     payment = money(s / m)
