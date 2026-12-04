@@ -11,7 +11,7 @@ def money(x):
 
 s = Decimal(input('Размер кредита:'))
 x = Decimal(input('Процентная ставка годовых:'))
-y = Decimal(input('Количество лет:'))
+y, y1 = [Decimal(x) for x in  input('Количество лет и месяцев(через пробел):').split()]
 
 while s <= 0 or x < 0 or y <= 0:
     print(f'\nВведите положительные значения')
