@@ -1,6 +1,6 @@
 from decimal import Decimal, getcontext
 
-n = int(input('Укажите точность(целое число):\n'))
+n = abs(int(input('Укажите точность(целое положительное число):\n')))
 
 getcontext().prec = abs(n)
 
